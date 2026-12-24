@@ -1,0 +1,122 @@
+{
+  "baseline_tag": "v9.7.0",
+  "baseline_commit": "26e58e4e05034498ab5d41225672262a549c5e35",
+  "version": "v9.7.0-ecb68.1",
+  "branch": "feat/match_ecb_file_headers",
+  "files": [
+    {
+      "path": "artefacts/smcubes_artefacts/member_hierarchy_node.csv",
+      "rows": 23407,
+      "old_header": [
+        "ID",
+        "MAINTENANCE_AGENCY_ID",
+        "MEMBER_HIERARCHY_ID",
+        "MEMBER_ID",
+        "LEVEL_NUMBER",
+        "PARENT_MEMBER_ID",
+        "COMPARATOR",
+        "OPERATOR",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "header": [
+        "ID",
+        "MEMBER_HIERARCHY_ID",
+        "MEMBER_ID",
+        "LEVEL_NUMBER",
+        "PARENT_MEMBER_ID",
+        "COMPARATOR",
+        "OPERATOR",
+        "MAINTENANCE_AGENCY_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "515f9f482100b2a0aac5f889a3f4abe653138f38815d32ee53a3f4bd1823292c",
+      "sha256": "dbca9febbaff3332344406c8d686cdbf79f5fb0e6bb92e37f55c8d5822c97321"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/subdomain.csv",
+      "rows": 2,
+      "old_header": [
+        "MAINTENANCE_AGENCY_ID",
+        "SUBDOMAIN_ID",
+        "NAME",
+        "DOMAIN_ID",
+        "CODE",
+        "FACET_ID",
+        "DESCRIPTION",
+        "IS_NATURAL",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "header": [
+        "MAINTENANCE_AGENCY_ID",
+        "SUBDOMAIN_ID",
+        "NAME",
+        "DOMAIN_ID",
+        "CODE",
+        "FACET_ID",
+        "DESCRIPTION",
+        "IS_NATURAL",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "9cbebbadf6922ef7481a01814280850a23b7d5faceaeabe4651bfb6b2c20ea41",
+      "sha256": "3a6371056dd20a33ba17cc639b03d358caec87c509e68275113d1fe244613c6f"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/member_hierarchy.csv",
+      "rows": 1193,
+      "old_header": [
+        "MAINTENANCE_AGENCY_ID",
+        "MEMBER_HIERARCHY_ID",
+        "CODE",
+        "DOMAIN_ID",
+        "NAME",
+        "DESCRIPTION",
+        "IS_MAIN",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "header": [
+        "MAINTENANCE_AGENCY_ID",
+        "MEMBER_HIERARCHY_ID",
+        "CODE",
+        "DOMAIN_ID",
+        "NAME",
+        "DESCRIPTION",
+        "IS_MAIN",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "5c1acf460e81844a2ed6718219b74768d7eee3318a7ddea84c10f81a0e7504f8",
+      "sha256": "8c935cc4301cad5ee34ffb7d3d25d21920f94f4413782afb81fa9fc0715a7eff"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/subdomain_enumeration.csv",
+      "rows": 2,
+      "old_header": [
+        "ID",
+        "MAINTENANCE_AGENCY_ID",
+        "MEMBER_ID",
+        "SUBDOMAIN_ID",
+        "VALID_FROM",
+        "VALID_TO",
+        "ORDER_NUMBER"
+      ],
+      "header": [
+        "ID",
+        "MEMBER_ID",
+        "SUBDOMAIN_ID",
+        "ORDER_NUMBER",
+        "MAINTENANCE_AGENCY_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "80b839496f8a58d571234e0e32eae41de5ae8396ad57fd62a28869ef4ddc0adb",
+      "sha256": "4a74957e967a20486bc4cad776e45f90a36c2bad43e17bc1acf6b8c85bdc13fa"
+    }
+  ],
+  "archived_removed_values": [],
+  "compatibility_notes": []
+}

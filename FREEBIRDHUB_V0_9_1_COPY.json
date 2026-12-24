@@ -1,0 +1,11 @@
+{
+  "version": "v0.9.1",
+  "source_repository": "https://github.com/RBirdwatcher/freebird.eil67.non-reference-definition-extensions.finrep",
+  "source_branch": "feat/match_ecb_file_headers",
+  "source_commit": "5e4940ab8322ef18b559805db536ad10f2937aad",
+  "source_content_version": "v9.7.0-ecb68.1",
+  "target_repository": "https://github.com/FreeBIRDHub/freebird.eil67.non-reference-definition-extensions.finrep",
+  "previous_target_commit": "3f5095a64564e3426436ec6b197b5f3754dadf23",
+  "copied_on": "2026-11-18",
+  "content_policy": "CSV, code and fixture bytes retained; release metadata, dependency pins and report-package versions updated."
+}

@@ -1,0 +1,109 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/member_hierarchy.csv",
+      "row_selector": "non-reference extension rows",
+      "rows_expected": 1193,
+      "rows_written": 1193,
+      "semantic_type": "member_hierarchy",
+      "sha256": "8c935cc4301cad5ee34ffb7d3d25d21920f94f4413782afb81fa9fc0715a7eff",
+      "source_file": "artefacts/smcubes_artefacts/member_hierarchy.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/member_hierarchy_node.csv",
+      "row_selector": "non-reference extension rows",
+      "rows_expected": 23407,
+      "rows_written": 23407,
+      "semantic_type": "member_hierarchy_node",
+      "sha256": "fd90c6c11fe9ae367a330fc26cba8c2bb558d7774883f1d373340dc38b39c0b4",
+      "source_file": "artefacts/smcubes_artefacts/member_hierarchy_node.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/subdomain.csv",
+      "row_selector": "non-reference extension rows",
+      "rows_expected": 2,
+      "rows_written": 2,
+      "semantic_type": "subdomain",
+      "sha256": "2d6ee88ba37c436b4cabce1216e3c7d5727df5939b803e87bca5356e49e9758c",
+      "source_file": "artefacts/smcubes_artefacts/subdomain.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/subdomain_enumeration.csv",
+      "row_selector": "non-reference extension rows",
+      "rows_expected": 2,
+      "rows_written": 2,
+      "semantic_type": "subdomain_enumeration",
+      "sha256": "3d59982c648293f112c7ba33e1515780f8cc8610743a95e60421ac951f615d82",
+      "source_file": "artefacts/smcubes_artefacts/subdomain_enumeration.csv"
+    }
+  ],
+  "based_on_release": {
+    "branch": "regcommunity-demo-1.2.0",
+    "commit": "81659c4a681cb399bdd15f52877f3396dfb73c0e",
+    "note": "Updated module content and metadata; see Git history and RELEASE_NOTES.md.",
+    "repository_url": "https://github.com/regcommunity/freebird.eil67.non-reference-definition-extensions.finrep"
+  },
+  "copied_from": {
+    "branch": "v1.2.0",
+    "commit": "36e44ccfb7d4f7ec88cc6f7624ba5560f368ee8e",
+    "repository_url": "https://github.com/BIRD-Software-Solutions/freebird.eil67.non-reference-definition-extensions.finrep"
+  },
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.non-reference-definitions.finrep"
+    ]
+  },
+  "dependency_versions": {
+    "freebird.non-reference-definitions.finrep": "v1.3.0"
+  },
+  "extracted_from": {
+    "branch": "feat/f04_05_inline",
+    "commit": "e00d0d4f9a84f52034e9b0d2a8587c2ce9466995",
+    "path": "modules/freebird.eil67.non-reference-definition-extensions.finrep",
+    "repository_url": "https://github.com/BIRD-Software-Solutions/modular_artifacts_eil_67_sm2"
+  },
+  "module_id": "freebird.non-reference-definition-extensions.finrep",
+  "module_type": "non_reference_definition_extensions",
+  "notes": [
+    "Non-reference hierarchy and subdomain extensions.",
+    "Coordinated RBirdwatcher release v9.5.0; all selected content-module dependencies use v9.5.0.",
+    "Coordinated RBirdwatcher release v9.6.0; dependency tags and exact commit pins updated together.",
+    "Coordinated RBirdwatcher release v9.7.0; dependency tags and exact commit pins updated together.",
+    "BIRD 6.8 header-alignment testing branch based on v9.7.0; see BIRD_6_8_HEADER_MIGRATION.json for preserved values and compatibility.",
+    "FreeBIRDHub v0.9.1 copies the verified RBirdwatcher BIRD 6.8 content; dependencies select v0.9.1 tags and exact FreeBIRDHub commits.",
+    "v0.9.2: coordinated module versions, tags and exact dependency commits; content preserved.",
+    "v0.9.3: coordinated FINREP module and test-suite release with exact dependency pins; includes the published F04.01 parent cube-link repair.",
+    "FreeBIRDHub release v0.9.6; module version, dependency versions, dependency tags and exact commit pins updated together.",
+    "FreeBIRDHub release v0.9.8; content of BIRD-Software-Solutions freebird.non-reference-definition-extensions.finrep v0.9.8 (78eb9c5cf87d), with release repository URLs and exact dependency commit pins pointing at FreeBIRDHub.",
+    "FreeBIRDHub release v0.9.9: content unchanged; dependencies pinned to their v0.9.9 commits.",
+    "FreeBIRDHub release v0.9.10: content unchanged; dependencies pinned to their v0.9.10 commits.",
+    "FreeBIRDHub release v0.9.11: content unchanged; dependencies pinned to their v0.9.11 commits.",
+    "FreeBIRDHub release v0.9.12: content unchanged; dependencies pinned to their v0.9.12 commits.",
+    "FreeBIRDHub release v0.9.13: content unchanged; dependencies pinned to their v0.9.13 commits.",
+    "FreeBIRDHub release v0.9.14: content unchanged; dependencies pinned to their v0.9.14 commits.",
+    "FreeBIRDHub release v0.9.15: content unchanged; dependencies pinned to their v0.9.15 commits."
+  ],
+  "origin_repository_source": {
+    "branch": "v0.9.3",
+    "commit": "892bf321b7f19635a46a6cf1c7618dbccc51a6f8",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.eil67.non-reference-definition-extensions.finrep"
+  },
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.non-reference-definition-extensions.finrep"
+  },
+  "smcubes_standard": "2.0",
+  "source_commit": "7591fcfbd9600f9eed29e569939ecb960a334a70",
+  "source_repo": "https://github.com/BIRD-Software-Solutions/modular_artifacts_eil_67_sm2",
+  "status": "release",
+  "version": "v1.3.0"
+}
